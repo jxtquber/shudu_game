@@ -1,0 +1,11 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "sudoku_harmonyos",
+  "version": "1.0.0",
+  "description": "HarmonyOS ArkTS Sudoku game port based on MIT-licensed sudoku.js ideas",
+  "main": "",
+  "author": "Codex",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}

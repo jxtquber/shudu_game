@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "数独游戏"
+    },
+    {
+      "name": "module_desc",
+      "value": "一个鸿蒙 ArkTS 数独游戏"
+    }
+  ]
+}
